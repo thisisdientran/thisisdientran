@@ -11,7 +11,7 @@ check out my latest creations:
 
 🎲 [Canect](https://canect.vercel.app) — go outside. make friends. play board games. ![HOT](https://img.shields.io/badge/HOT-🔥-red?style=flat-square)
 
-⚡ **Loop** — building software that builds software. what could possibly go wrong?
+⚡ [Loop](https://loop-website-sigma.vercel.app) — building software that builds software. what could possibly go wrong?
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Silkscreen&size=18&pause=1000&color=FF4500&width=435&lines=it+works+on+my+machine;probably+overengineering;shipping+random+ideas)
 
