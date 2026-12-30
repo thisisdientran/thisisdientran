@@ -1,16 +1,20 @@
-## Hi there 👋
 
-<!--
-**thisisdientran/thisisdientran** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 🛸 welcome to my little corner of the internet
 
-Here are some ideas to get you started:
+i like code, board games, and making computers do things for me.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+currently exploring devops, cybersecurity & AI/ML.
+
+🚧 **permanently under construction** 🚧
+
+check out my latest creations:
+
+🎲 [Canect](https://canect.vercel.app) — go outside. make friends. play board games. ![HOT](https://img.shields.io/badge/HOT-🔥-red?style=flat-square)
+
+⚡ **Loop** — building software that builds software. what could possibly go wrong?
+
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Silkscreen&size=18&pause=1000&color=FF4500&width=435&lines=it+works+on+my+machine;probably+overengineering;shipping+random+ideas)
+
+🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥
+
+thanks for visiting. go drink some water.
